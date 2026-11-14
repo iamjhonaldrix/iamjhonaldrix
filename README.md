@@ -1,10 +1,9 @@
-
 <h1 align="center">HEY It's b3rl1n!</h1>
 
 <h2>About Me</h2>
-<p align="left">I’m an IT student at PUP Santa Maria Campus passionate about web development and cybersecurity. I'm currently learning to develop secure and scalable web applications while turning ideas into functional systems. I am eager to understand systems and networks in depth and able to communicate to computer clearly and effectively. Through Capture The Flag (CTF) challenges, I continuously sharpen my skills in ethical hacking, system security, and full-stack development to build impactful digital solutions.</p>
+<p align="left">I’m an IT student at PUP Santa Maria Campus passionate about web development and cybersecurity. I'm currently learning to develop secure and scalable web applications while turning ideas into functional systems. I am eager to understand systems and networks in depth and able to communicate to computer clearly and effectively. Through Capture The Flag (CTF) challenges, I continuously sharpen my skills in ethical hacking, system security, and full-stack development to build impactful digital solutions. I'm also learning to containerize apps with <b>Docker</b> and deploy them on <b>Microsoft Azure</b>.</p>
 
-- 🌱 I’m currently learning **CTF**
+- 🌱 I’m currently learning **CTF**, **Docker**, and **Microsoft Azure**
 - 🤝 I’m looking for help / assistant with my **learning journey in Tech field / cybersecurity**
 - 👨‍💻 Learn more about me [https://www.jhonaldrixbernil.dev/](https://www.jhonaldrixbernil.dev/)
 - 📝 I regularly write articles / CTF writeups on [https://b3rl1n.gitbook.io/b3rl1n](https://b3rl1n.gitbook.io/b3rl1n)
@@ -29,11 +28,20 @@
 <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
 </p>
 
+## ☁️ Cloud & DevOps  
+<p align="left">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+</p>
+
+🐳 Containerizing apps with <b>Docker</b> and deploying them on <b>Azure</b> (Azure Container Registry, Azure App Service / Container Apps) while keeping security in mind: minimal images, non-root users, and secret management.
+
 ## 🔬 Specializations  
 💥 <b>Web Security</b> 
 🏴‍☠️ <b>CTF Player</b> 
 🌐 <b>Full-Stack Development</b> 
 🧱 <b>Linux & System Skills</b> 
+🐳 <b>Docker & Azure Deployments</b> 
 
 ---
 
@@ -41,6 +49,8 @@
 <p align="left">
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+<img src="https://img.shields.io/badge/Microsoft_Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
 </p>
 
 ---
