@@ -8,7 +8,7 @@
 - 👨‍💻 Learn more about me [https://www.jhonaldrixbernil.dev/](https://www.jhonaldrixbernil.dev/)
 - 📝 I regularly write articles / CTF writeups on [https://b3rl1n.gitbook.io/b3rl1n](https://b3rl1n.gitbook.io/b3rl1n)
 - 📫 How to reach me **jhonaldrix692@gmail.com**
-- ⚡ Fun fact **I think I am funny but ask a lot of questions when I'm curious and want to learn**
+- ⚡ Fun fact **funny but ask a lot of questions, im curious and always eager to learn**
 
 ---
 
